@@ -119,6 +119,41 @@ flowchart TD
 
 **Research area:** Scientific computing, numerical simulation and additive manufacturing.
 
+
+## Installation and Usage
+
+### Prerequisites
+
+- Python 3
+- FreeFEM++
+- ParaView
+
+FreeFEM++ and ParaView must be installed separately.
+
+### Python Dependencies
+
+Install the required Python packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+### Launch the Application
+
+From the repository root, run:
+
+```bash
+python src/GUI8.py
+```
+
+### Current Limitations
+
+- The application was originally developed within a research environment.
+- Some simulation examples require additional FreeFEM++ macros.
+- Compatibility with different operating systems has not yet been fully tested.
+- The complete simulation workflow requires further validation after repository restructuring.
+
+
 ## Project Status
 
 The graphical interface was developed as part of a research internship.
