@@ -1,0 +1,61 @@
+{
+    "material": "material1",
+    "thermal_conductivity": [
+        {
+            "value": 0.0034,
+            "temperature": 300.0
+        },
+        {
+            "value": 0.0056,
+            "temperature": 600.0
+        },
+        {
+            "value": 0.0067,
+            "temperature": 900.0
+        },
+        {
+            "value": 0.0078,
+            "temperature": 1200.0
+        }
+    ],
+    "thermal_diffusivity": [
+        {
+            "value": 0.0045,
+            "temperature": 300.0
+        },
+        {
+            "value": 0.0067,
+            "temperature": 600.0
+        },
+        {
+            "value": 0.0089,
+            "temperature": 900.0
+        }
+    ],
+    "additional_parameters": {
+        "rho": [
+            {
+                "value": 4.46e-06
+            }
+        ],
+        "h": [
+            {
+                "value": 5e-05
+            }
+        ],
+        "Cp": [
+            {
+                "value": 12.0,
+                "temperature": 300.0
+            },
+            {
+                "value": 24.0,
+                "temperature": 600.0
+            },
+            {
+                "value": 56.0,
+                "temperature": 900.0
+            }
+        ]
+    }
+}

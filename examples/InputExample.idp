@@ -1,0 +1,23 @@
+macro InputData(LongTh0,LongTh1,WideTh0,WideTh1,ThickTh0,ThickTh1,CouplingThickness,rho,k,Cp,h,speed,steps,nameTh0,nameTh1)
+{
+    LongTh0 = 76.2;
+    LongTh1 = 9.0;
+    WideTh0 = 38.1;
+    WideTh1 = 3.0;
+    ThickTh0 = 6.35;
+    ThickTh1 = 1.5;
+    CouplingThickness = 0.25;
+    rho = 4.46e-06;
+    
+        k.resize(4, 2);
+        k = [[300.0, 0.0034], [600.0, 0.0056], [900.0, 0.0067], [1200.0, 0.0078]];
+    
+        Cp.resize(3, 2);
+        Cp = [[300.0, 12.0], [600.0, 24.0], [900.0, 56.0]];
+    h = 5e-05;
+    speed = 8.6;
+    steps = 50;
+    nameTh0 = "Meshes/Th0/Th0_1.0.mesh";
+    nameTh1 = "Meshes/Th1/Th1_1.0.mesh";
+}
+//
